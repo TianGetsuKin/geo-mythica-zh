@@ -1,6 +1,6 @@
-# Geo Mythica Build 20819808 · 简体中文试玩补丁 r60
+# Geo Mythica Build 20819808 · 简体中文试玩补丁 r61
 
-**[下载中文补丁 ZIP](https://github.com/TianGetsuKin/geo-mythica-zh/releases/download/r60/Geo_Mythica_zh_Build20819808_r60.zip)**　Steam Windows 版 · Build 20819808
+**[下载中文补丁 ZIP](https://github.com/TianGetsuKin/geo-mythica-zh/releases/download/r61/Geo_Mythica_zh_Build20819808_r61.zip)**　Steam Windows 版 · Build 20819808
 
 ## 安装
 
@@ -19,16 +19,22 @@
 **怎么还原？**  
 按包内清单移走汉化新增的文件，再恢复备份或验证完整性。
 
-## 本版内容
+## 本次更新
 
-补译装备、技能和队伍菜单，修正部分技能名仍显示英文的问题。
+修正了技能和道具说明中的目标、持续时间与解除条件，统一了战斗教学里的招式名和任务提示。
 
-进入初始房间，查看练习木刀的装备栏、直臂推挡和角色状态页。开场手绘地图、部分图标和 FURY 等文字保留英文。开发者解说已译 388 条，另有 1,418 条英文。
+## 汉化范围
+
+含剧情、任务、装备、技能和队伍菜单译文。
+
+开场手绘地图、部分图标和 FURY 等文字保留英文。开发者解说已译 388 条，另有 1,418 条英文。
+
+本版已在独立副本验证安装和还原，尚未进游戏试玩。上版在 Windows 抽查了初始房间的装备栏、直臂推挡和角色状态页。
 
 公告未标明游戏版本，请按上方 Build 核对。
 
-[反馈问题](https://github.com/TianGetsuKin/geo-mythica-zh/issues)　请附游戏版本、出问题的场景和截图。
+[反馈问题](https://github.com/TianGetsuKin/geo-mythica-zh/issues)　请附游戏版本、所在场景和截图。
 
-免费汉化，翻译与校对有 AI 参与。仅抽测 Windows 版，未通关。
+免费汉化，翻译与校对有 AI 参与。
 
-[Update Notes for July 14, 2025 · 2025-07-14](https://store.steampowered.com/news/app/1699030/view/636812613495292399) · [校验值](https://github.com/TianGetsuKin/geo-mythica-zh/releases/download/r60/SHA256SUMS.txt)
+[Update Notes for July 14, 2025 · 2025-07-14](https://store.steampowered.com/news/app/1699030/view/636812613495292399) · [校验值](https://github.com/TianGetsuKin/geo-mythica-zh/releases/download/r61/SHA256SUMS.txt)
