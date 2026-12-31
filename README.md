@@ -84,3 +84,5 @@
 [反馈问题](https://github.com/TianGetsuKin/geo-mythica-zh/issues)时，请附游戏版本、所在场景和截图。
 
 官方公告　[Update Notes for July 14, 2025 · 2025-07-14](https://store.steampowered.com/news/app/1699030/view/636812613495292399)　·　[校验值](https://github.com/TianGetsuKin/geo-mythica-zh/releases/download/r62/SHA256SUMS.txt)
+
+[参与校对 · 汉化译稿与构建方法](maintenance/README.md)
